@@ -1,0 +1,11 @@
+model,program,compiled,retries,matched,python_time,cpp_time,speedup,note
+qwen2.5-coder,bubble_sort,True,0,False,1.1413966000000073,0.010986299999785842,,"Compiled (retries used: 0), but the outputs DO NOT match."
+qwen2.5-coder,collatz,True,0,True,1.0947087000004103,0.019499999999879947,56.13890769267436,Compiled (retries used: 0). Outputs match. Speedup: 56.1x
+qwen2.5-coder,fibonacci,True,0,True,0.9260961999998472,0.02582559999973455,35.85961991238794,Compiled (retries used: 0). Outputs match. Speedup: 35.9x
+qwen2.5-coder,gcd_sum,True,0,True,0.855631099999755,0.15591429999994944,5.487829531993104,Compiled (retries used: 0). Outputs match. Speedup: 5.5x
+qwen2.5-coder,knapsack,True,0,True,0.9861955000001217,0.012846300000092015,76.76883616240146,Compiled (retries used: 0). Outputs match. Speedup: 76.8x
+openai/gpt-oss-120b,bubble_sort,True,0,True,1.3214580999997452,0.018029400000159512,73.29462433514448,Compiled (retries used: 0). Outputs match. Speedup: 73.3x
+openai/gpt-oss-120b,collatz,True,0,True,1.1462897000001249,0.017513399999643298,65.45215092577523,Compiled (retries used: 0). Outputs match. Speedup: 65.5x
+openai/gpt-oss-120b,fibonacci,True,0,True,0.9618935000003148,0.024844100000336766,38.71718033606676,Compiled (retries used: 0). Outputs match. Speedup: 38.7x
+openai/gpt-oss-120b,gcd_sum,True,0,True,0.8556433000003381,0.07245249999959924,11.809713950589295,Compiled (retries used: 0). Outputs match. Speedup: 11.8x
+openai/gpt-oss-120b,knapsack,True,0,True,0.9737666999999419,0.01380909999988944,70.51630446645605,Compiled (retries used: 0). Outputs match. Speedup: 70.5x
